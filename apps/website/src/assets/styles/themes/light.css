@@ -1,0 +1,50 @@
+.theme-light {
+
+    color-scheme: light;
+
+    /*
+     * Surface
+     */
+
+    --color-background: var(--color-white);
+    --color-surface: var(--color-gray-50);
+    --color-surface-secondary: var(--color-gray-100);
+
+    /*
+     * Content
+     */
+
+    --color-text: var(--color-gray-900);
+    --color-text-muted: var(--color-gray-500);
+
+    /*
+     * Border
+     */
+
+    --color-border: var(--color-gray-200);
+
+    /*
+     * Brand
+     */
+
+    --color-primary: var(--color-blue-600);
+    --color-primary-hover: var(--color-blue-700);
+
+    --color-secondary: var(--color-gray-700);
+
+    /*
+     * On Colors
+     */
+
+    --color-on-primary: var(--color-white);
+    --color-on-secondary: var(--color-white);
+
+    /*
+     * Feedback
+     */
+
+    --color-success: var(--color-green-600);
+    --color-warning: var(--color-yellow-500);
+    --color-danger: var(--color-red-600);
+
+}

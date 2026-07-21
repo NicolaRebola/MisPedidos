@@ -1,23 +1,49 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+---
+import '../assets/styles/index.css';
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
+import { HeaderComponent } from '../components/header/header.component';
+
+const navigation = [
+    {
+        label: 'Inicio',
+        href: '/'
+    },
+    {
+        label: 'Características',
+        href: '/features'
+    },
+    {
+        label: 'Precios',
+        href: '/pricing'
+    }
+];
+
+const action = { 
+    label: 'Probar Demo',
+    href: '/demo'
+};
+---
+
+<!doctype html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mis Pedidos</title>
+</head>
+
+<body>
+
+    <HeaderComponent title="Mis Pedidos" navigation={navigation} action={action} />
+
+    <main>
+
+        <slot />
+
+    </main>
+
+</body>
+
+</html>

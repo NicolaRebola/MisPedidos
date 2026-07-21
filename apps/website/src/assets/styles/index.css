@@ -1,0 +1,16 @@
+@import "./primitives.css";
+@import "./semantic.css";
+@import "./themes/light.css";
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-family-sans);
+}

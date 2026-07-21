@@ -1,0 +1,54 @@
+<header class="header">
+
+    <div class="header__container">
+
+        <div class="header__brand">
+
+            @if (logo()) {
+
+                <img
+                    class="header__logo"
+                    [src]="logo()!"
+                    [alt]="title()">
+
+            }
+
+            <span class="header__title">
+
+                {{ title() }}
+
+            </span>
+
+        </div>
+
+        <nav class="header__navigation">
+
+            @for (item of navigation(); track item.href) {
+
+                <a
+                    class="header__link"
+                    [href]="item.href">
+
+                    {{ item.label }}
+
+                </a>
+
+            }
+
+        </nav>
+
+        @if (action()) {
+
+            <a
+                class="header__action"
+                [href]="action()!.href">
+
+                {{ action()!.label }}
+
+            </a>
+
+        }
+
+    </div>
+
+</header>
